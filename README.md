@@ -33,6 +33,11 @@ Open a video (or drop it on the window). Scripts beside it are found by name: `v
 `.surge .sway .twist .roll .pitch .vib .suction` for the other axes, or one combined file. The page on the right holds everything about
 this video: its script and versions, timing, smoothing, and filling gaps.
 
+![The library beside the player: folders, search, filters and a heatmap on every video](docs/screens/library.png)
+
+The library sits beside the player: add your folders, then search, filter and sort, with a small heatmap on every video. A
+full-screen library is in development.
+
 ![The device card: connection, feel presets, smoothing and safety limits](docs/screens/device.png)
 
 The device card connects the SR6 and holds the presets (keys 1 to 0 for feel, ⇧1 to ⇧0 for smoothing) and the safety limits under
